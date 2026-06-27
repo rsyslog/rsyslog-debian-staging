@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Sat, 27 Jun 2026 13:38:37 +0000
+Date: Sat, 27 Jun 2026 13:44:56 +0000
 Description: rsyslog Debian daily staging packages
 Label: rsyslog Debian daily staging
 Origin: Adiscon
 Suite: trixie
 MD5Sum:
- c2fc1dd4ea98b7bb9aa63e3c6ab22984              210 Release
- aabe880a3c33bd9f13920168e1f3a993            34702 main/binary-amd64/Packages
- 917240136b30d3db6f9ecff7d485c139             9704 main/binary-amd64/Packages.xz
+ 73bfbeb864cce795ab575c6e0174fd9c              210 Release
+ 4312442a93feb4a269c3d2ddca0e438f            69404 main/binary-amd64/Packages
+ 3ec23721c4f1d1d943168cc38ebf004c            15384 main/binary-amd64/Packages.xz
 SHA1:
- 55140bd5b35192e47deabb3de072e520aa957cfd              210 Release
- 6e706ddc694d68a8813bf86a4af1d511a0477de3            34702 main/binary-amd64/Packages
- 74cd451c821c135d57b1ae59feaef6dc44a84c53             9704 main/binary-amd64/Packages.xz
+ 88e8815c2fa5af6a4f472135acd0d5c4640fa441              210 Release
+ cbf495c6b2db548be0841eac461e2894678f1e22            69404 main/binary-amd64/Packages
+ e2e6c583e89e785f40b9a7053c9824aafb9f14fd            15384 main/binary-amd64/Packages.xz
 SHA256:
- 117d6d2669fc827b3dbf7cab5393448e6f4aa228d292079788f867bf38a26045              210 Release
- 4ad1f3b86b7774d3a088625e9fa1bdfa40692c969d1aed87950ce7f9c5a919c2            34702 main/binary-amd64/Packages
- c9870c9806035beab15c94f0afc0ceda20b9b7c270eb767286d0d56b1af67c7f             9704 main/binary-amd64/Packages.xz
+ 9fce5faa88c80058b0734a6030c597532715e8d15a755b13edcfe24f84058f62              210 Release
+ 6f29fae1d3555cad4d461a64a71825d14f039d75aac66bd6b5233079ccd4824c            69404 main/binary-amd64/Packages
+ e18bace705a2d44a4c7ff519639799fe247e8c361d2b5795f36e5cc0d1d68138            15384 main/binary-amd64/Packages.xz
 SHA512:
- 1064e6c5f6845f2e2993499fd5d3f7eadda50b9aa645660eb7422cc4473531854fb965704ec8b8e1b50448b36affebcce2b0a6f79914d5a5461e4bd6148c1048              210 Release
- 4f4424fbe1bb33c02e6e3bf163764e8111c58062f2a386e0cc2ab0d21e9f686d6708c389d25886f325965e78cda4857260c5261aeb1b5909cb055adf05095f06            34702 main/binary-amd64/Packages
- 93b5cc9aad52a7c4a19b9e262b4cc5c11cdcf64ee09c010305253c33df53f21109c4d3210fc64636b8a650d253dd6039661e2aae3f1e7432dd8b2137052d3f2f             9704 main/binary-amd64/Packages.xz
+ 63c100b0d216e35100da77ffe333c68aec414bb1c9c3f99ee430c66211ea6a6c9c4aea3b6eae02edf067550e59a2c076f342220b62abbf4d42cb6e2fa900bb1c              210 Release
+ e76847fe40676acae92800d3104164d975e8aa999f60f210599f6f09f993571e311b73552e02981cd029756340cb26beb47c8f53617abd9b71fdfb240ba2c63b            69404 main/binary-amd64/Packages
+ e70ec85fc9ba664f5b1d59e52863622806a004e97d58d88578bb285ab4c360ff368bafefc7914b2470a13165e8cf47e409fb3cff1b16f9cedbb0a80881edd1a0            15384 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSzx9XO4lwRhskxUrPicNCfMXwVegUCaj/SXQAKCRDicNCfMXwV
-eigFAP9Mu3yAdzk5B1fMzTKBv6ICdz0H87gocz9BUiOt6mXRpQD5Ac4duLmcJ6if
-voaRcLzz/FLxlxPqD8KJS/cH5PgQzAk=
-=cgai
+iHUEARYKAB0WIQSzx9XO4lwRhskxUrPicNCfMXwVegUCaj/T2AAKCRDicNCfMXwV
+eskMAQDoxEGHEifRm9na7mvPUaCvFEENS85I4NSPlC4QVCnSmwD9E5Y6E5UN8fsH
+FwKbcfl8LnO977Y3VLJ42PMkKY5dwg8=
+=JSEw
 -----END PGP SIGNATURE-----

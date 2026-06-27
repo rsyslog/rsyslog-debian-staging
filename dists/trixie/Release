@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Sat, 27 Jun 2026 13:44:56 +0000
+Date: Sat, 27 Jun 2026 13:58:09 +0000
 Description: rsyslog Debian daily staging packages
 Label: rsyslog Debian daily staging
 Origin: Adiscon
 Suite: trixie
 MD5Sum:
- 73bfbeb864cce795ab575c6e0174fd9c              210 Release
- 4312442a93feb4a269c3d2ddca0e438f            69404 main/binary-amd64/Packages
- 3ec23721c4f1d1d943168cc38ebf004c            15384 main/binary-amd64/Packages.xz
+ 1e4bfb22e38b08b0c540c361656308a0              210 Release
+ c3942a8e04ab2dd07d8a7e78a6f0a00f           104106 main/binary-amd64/Packages
+ 83236083ae94dee351c1abca8b560f4a            20940 main/binary-amd64/Packages.xz
 SHA1:
- 88e8815c2fa5af6a4f472135acd0d5c4640fa441              210 Release
- cbf495c6b2db548be0841eac461e2894678f1e22            69404 main/binary-amd64/Packages
- e2e6c583e89e785f40b9a7053c9824aafb9f14fd            15384 main/binary-amd64/Packages.xz
+ b3fa49b0571b2e8a834f8a02df880d2ce69dfcf7              210 Release
+ 781d97ae2d1e252acb2dde8932e1773c06e5c73a           104106 main/binary-amd64/Packages
+ 40852651d4c96cb39be879a35c01b32e569dc472            20940 main/binary-amd64/Packages.xz
 SHA256:
- 9fce5faa88c80058b0734a6030c597532715e8d15a755b13edcfe24f84058f62              210 Release
- 6f29fae1d3555cad4d461a64a71825d14f039d75aac66bd6b5233079ccd4824c            69404 main/binary-amd64/Packages
- e18bace705a2d44a4c7ff519639799fe247e8c361d2b5795f36e5cc0d1d68138            15384 main/binary-amd64/Packages.xz
+ 157d3ff5955424c6a6daa68489e08ca7a213552eff6fdbf4b4cc14c73b46b7be              210 Release
+ 4e7cb35c3429236dbe560f688dbed0060a9bb69aaf3a62112329ef285f03b77d           104106 main/binary-amd64/Packages
+ ae4d0d93698b82959ba6d219d680440a57108a322214bcbdd0ad25bc5b11827d            20940 main/binary-amd64/Packages.xz
 SHA512:
- 63c100b0d216e35100da77ffe333c68aec414bb1c9c3f99ee430c66211ea6a6c9c4aea3b6eae02edf067550e59a2c076f342220b62abbf4d42cb6e2fa900bb1c              210 Release
- e76847fe40676acae92800d3104164d975e8aa999f60f210599f6f09f993571e311b73552e02981cd029756340cb26beb47c8f53617abd9b71fdfb240ba2c63b            69404 main/binary-amd64/Packages
- e70ec85fc9ba664f5b1d59e52863622806a004e97d58d88578bb285ab4c360ff368bafefc7914b2470a13165e8cf47e409fb3cff1b16f9cedbb0a80881edd1a0            15384 main/binary-amd64/Packages.xz
+ 14d80e8a7b6e9cdffe1b86d8da14bb81998021f902e667f998a570b65d86590797e1d4890e8f0309b86b3bb2e51bd75f8998a9d8be99b151e72bd1567346632a              210 Release
+ 236be8a77c5ec84f125c74a5eb1a2e6b4611bfd402374230a11be43318ab7a07081e98626226cf9133e4f0b8291fe601ab29283018f30a61c9bf375340aa8e33           104106 main/binary-amd64/Packages
+ 9567c28e5b29db140359e3040baf068d40f72a2b7001d46af84f0735a02a5fdb5d3a961aec79149c640908cf4980adae1e6f25861d942b146b1e276d39470876            20940 main/binary-amd64/Packages.xz

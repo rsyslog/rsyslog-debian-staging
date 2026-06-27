@@ -2,210 +2,210 @@
   "architecture": "amd64",
   "files": [
     {
-      "name": "rsyslog-clickhouse-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "fb9aeb01cd7c09ca766f612e76fa1bea84e3d4bf2da6ded093824643c740534d",
+      "name": "rsyslog-clickhouse-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "1bcdd853c9e8a4d086ffba5180e366f307c569568505a12a97a2a9d5fcd96bbc",
       "size": 52100
     },
     {
-      "name": "rsyslog-clickhouse_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "e6713bdce3412801d0712603e3f6f8a244b7bd9b3d5c83372da79cc7c4b96c63",
-      "size": 332372
+      "name": "rsyslog-clickhouse_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "8f17562bc91b17f11fb15eb444e12bf2e6fdad019b6111e5f2076da4f6b6a6a4",
+      "size": 332368
     },
     {
-      "name": "rsyslog-czmq-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "9d8ec6eee4e6306cf2b8d43194f7a974383cbd7aa6e97a0543ca317cd26e7d87",
-      "size": 65812
+      "name": "rsyslog-czmq-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "9621bff27afdde4778aa2e8cd9734cea3948a10efa56acdc1cf74d32dce6e856",
+      "size": 65820
     },
     {
-      "name": "rsyslog-czmq_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "6bcabb97f8614b025e03cae4bcd4a4e26d683bdf3883d53a818e30d7a70a79b6",
-      "size": 335520
+      "name": "rsyslog-czmq_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "a48c785b445984953ba2ecd578d4f30626829ba54e56a5b2dd3185350cbe35ab",
+      "size": 335504
     },
     {
-      "name": "rsyslog-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "d9173181cf8802593c3fa79c3cb351c67335d717cbb06ab8ab2f808eee047627",
-      "size": 2183888
+      "name": "rsyslog-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "1d623b1ac8d039263eeb11dbe9d1847f6a3b8b418c24938f99ec7bf733ed4954",
+      "size": 2184068
     },
     {
-      "name": "rsyslog-doc_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_all.deb",
-      "sha256": "694260b352ba19055941a51d77e06c7df1ddd6c0e5c44a2e44aae90cb6106b23",
-      "size": 7810392
+      "name": "rsyslog-doc_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_all.deb",
+      "sha256": "84be40f91eae173079b0955fefa4c9eeee808b911dc7997649bbd55a7892730e",
+      "size": 7809672
     },
     {
-      "name": "rsyslog-docker-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "c03593fbac9a5540c735aef6372254ba46137dc5bea8e7d1a67affbe13b6eb40",
+      "name": "rsyslog-docker-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "24ee87045dc326f23ae0176085089c82bda56b2a9dba31289f79b40de141eea1",
       "size": 63972
     },
     {
-      "name": "rsyslog-docker_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "4e9f3df204014793498ea6d0627f41d031f47c55f858658705c6158f3e472bd0",
-      "size": 336996
+      "name": "rsyslog-docker_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "cf42287c48d6c2fa9b3f90415b27fa21484e203a93dd43e19f79ca792d0079a8",
+      "size": 336976
     },
     {
-      "name": "rsyslog-elasticsearch-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "8f0943d19436564b74726eb24a2dc985ea0d9c3c577886755c145881ff1c3149",
-      "size": 78004
+      "name": "rsyslog-elasticsearch-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "f6e291784915cd6adaf76f8d61562942bb498728dbbcc69034fc24473b4a22c4",
+      "size": 77996
     },
     {
-      "name": "rsyslog-elasticsearch_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "5b598bb356104ef641031fdf0783f5205b41154cb43a20f49d776241eaa2f50b",
-      "size": 342648
+      "name": "rsyslog-elasticsearch_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "be4b3539339db30872230c689187697a9192fded0ef25d146201a010a458c079",
+      "size": 342684
     },
     {
-      "name": "rsyslog-gnutls-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "84ddc6dffa2e3dc3633401113c4bdbab42714783e4e9b62dee554961d539c98a",
-      "size": 68732
+      "name": "rsyslog-gnutls-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "5a34a956088788e8b9298c06b0d4d687ab9ba15226af88362ad393de7a238b01",
+      "size": 68728
     },
     {
-      "name": "rsyslog-gnutls_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "3438a477d356241bdfe0a3b60fd5155febf855ce14fdf18a681c064884ba793a",
-      "size": 340088
+      "name": "rsyslog-gnutls_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "867f07654bceadf388a08fb2cb34f3e60ca2d9e015ded7807489c7667f5cbf2f",
+      "size": 340068
     },
     {
-      "name": "rsyslog-gssapi-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "ae254411f135224b3535d6bf46d56f5d306aa392f0b49b2b4a4e1c699744a543",
-      "size": 97640
+      "name": "rsyslog-gssapi-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "fbacffcf854929a2a83e3df5097c7db0b9690ff48feaba99fb3445524caccae5",
+      "size": 97668
     },
     {
-      "name": "rsyslog-gssapi_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "871b5a8067d23f975292245ec6a76dc4b8e080060b4cdc77ab288bbe6678a7c5",
-      "size": 337468
+      "name": "rsyslog-gssapi_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "010a1476da084c33edfb1aad3ad8d5cac17ab16af86222d52cd960acf7924294",
+      "size": 337452
     },
     {
-      "name": "rsyslog-hiredis-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "bfd95ef407a85da0d1f620a8e94db29255cda0b608e8eda7b91120f2e3235d37",
-      "size": 89836
+      "name": "rsyslog-hiredis-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "cc4f880a4b2627d14b7f36a23d136b0e8c7820205ea1c0104fbe489d2f21bb23",
+      "size": 89856
     },
     {
-      "name": "rsyslog-hiredis_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "5e1dc304a9d3be47556fb0919568780da1741736b2e287d579517ebcea5fd828",
+      "name": "rsyslog-hiredis_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "2f606b416fc61ef06aae4670f34957fad9456d78006bf51ccd21f7ac636515a6",
       "size": 345912
     },
     {
-      "name": "rsyslog-http-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "57ca3405654eab7aedc45a1b343ceb82b468d0e21cab6cfbfceacb714607adb1",
-      "size": 79476
+      "name": "rsyslog-http-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "bc264802432a7e218f04a9f1f1dca8b2f9a3efcfcb10f61f1649387e910147d9",
+      "size": 79472
     },
     {
-      "name": "rsyslog-http_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "77d54c3614a75210974946ef3dbd5dc17469fee32b152a7ccb2773f1b3296a41",
-      "size": 343752
+      "name": "rsyslog-http_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "98c5850d45aedfa5d8f251d4781e13af1c8998f6dccbf1b4a60ab00d0747ca51",
+      "size": 343736
     },
     {
-      "name": "rsyslog-kafka-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "b9163cbf857929dbe31d9d8bb6be0c13c4b07196e5aeb34a1c1f0123ec7a312d",
-      "size": 102280
+      "name": "rsyslog-kafka-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "d6592f5356907f757205b0d8c2808262fff931828850cb51a6e864275425fffb",
+      "size": 102240
     },
     {
-      "name": "rsyslog-kafka_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "5c0aea4e610c98670c9d59d447b2e953373291f59a47eb3fd487bdb1f4589607",
-      "size": 351028
+      "name": "rsyslog-kafka_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "4cad41cdd2af1412f8ebe9d6499f5f74ac6e51ab6b5fd288dcfa1156ba23256f",
+      "size": 351048
     },
     {
-      "name": "rsyslog-kubernetes-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "e4757d7670dc22fec62f6072fa5492f46c7ac751b13dfc52de89e2469a1cc7f2",
-      "size": 61784
+      "name": "rsyslog-kubernetes-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "10696d719afb178634c277e997ac222f9daa32b7ad109bf639b558e1794de775",
+      "size": 61788
     },
     {
-      "name": "rsyslog-kubernetes_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "c868d2a4ce510c4e7847c9ebdddc5134ea199697eb89292173c23bce3679bae8",
-      "size": 338924
+      "name": "rsyslog-kubernetes_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "b98933b301ee584ded7b4940525b2545088715c5f5ad27b73c99c669a711dd01",
+      "size": 338932
     },
     {
-      "name": "rsyslog-mongodb-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "36b4ca5d5f6d4130fabb90fefe41f424709a826171459d8fcfebbf55f9c8d776",
+      "name": "rsyslog-mongodb-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "6442fd3cfe28ff67fc17fd248e72c531fd5bf4ebda2c9d27baf398916bc1861d",
       "size": 43108
     },
     {
-      "name": "rsyslog-mongodb_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "db03a1106e5deca218eb45f969c2150e45ea0a7fcdbeb8880514ca45a2f35cad",
-      "size": 333044
+      "name": "rsyslog-mongodb_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "5e5da728e027c66d5d676a10ed2ac2d098e9766d6ab6eb4f33003c8eeb3393c0",
+      "size": 333048
     },
     {
-      "name": "rsyslog-mysql-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "7c3fda7578ab35e21819ae207be875e3e5ecdd29f06071a75578c8e866b523cc",
-      "size": 42656
+      "name": "rsyslog-mysql-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "19f08cd7cac0774562435e037af9c24e5607ca9a6a6f716b8a41f13b5660351c",
+      "size": 42652
     },
     {
-      "name": "rsyslog-mysql_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "bb6e39388011c30318f7205cf64b5d2da49737719420f06f538b9b65d1901cb3",
-      "size": 331992
+      "name": "rsyslog-mysql_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "d39a242aa89a85492be860af597df6f4b6b3104f9914fbf26d0631682a535446",
+      "size": 332000
     },
     {
-      "name": "rsyslog-openssl-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "0a77de96cfe475b3c88c363c66b22260c2ace3f0e237db89e5fbb6c04eca0e89",
-      "size": 159784
+      "name": "rsyslog-openssl-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "66949bb70cfe323d75c5c1e83a46ce992940fb3c3b726ab45e5effa663f61695",
+      "size": 159796
     },
     {
-      "name": "rsyslog-openssl_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "70692ba2a9019e3890471f4f9a1a71d1413326920e9ed00af675faecc5ddcaf0",
-      "size": 365248
+      "name": "rsyslog-openssl_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "f9cbb7b5041790516a71b0c60c96996af705dabd388f52bd926a05df13013fe4",
+      "size": 365332
     },
     {
-      "name": "rsyslog-pgsql-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "cb4f9493fed9205b55d073e7905c792e058eb5f7657ea0469aebba76780db779",
-      "size": 32348
+      "name": "rsyslog-pgsql-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "ce1c7404e198f56344c820fa7e1e5176714c34478b987b72d1a4806bb1413d0d",
+      "size": 32352
     },
     {
-      "name": "rsyslog-pgsql_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "f2f2ea849f9258730a5d8b212dc4abe83527f37a27d4bb581dd757469b025a5f",
-      "size": 331392
+      "name": "rsyslog-pgsql_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "2e94bde4175001a39619692e96550f5456c2f205c5f3ad0348e40dc0a69f83e6",
+      "size": 331396
     },
     {
-      "name": "rsyslog-relp-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "9d5b095a96d11883c49c6a81db435079d48d0c400cf1cc57abeabaaba6e75395",
-      "size": 78252
+      "name": "rsyslog-relp-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "5b42306767971596fcd9c101550060a92ba19c90d2a5c2e59893aff745cb8afa",
+      "size": 78284
     },
     {
-      "name": "rsyslog-relp_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "61d2933c8a6fe9657cca4b0bb265545e6b4dac6436429d50951090f99d2f550e",
-      "size": 339144
+      "name": "rsyslog-relp_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "f974965a9dd146d45f641278ff3a717326c5662c1dfb09c1a843fc39943ab707",
+      "size": 339172
     },
     {
-      "name": "rsyslog-snmp-dbgsym_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "dc5025cf4556d3bfea55fb6596a3ac0172537989a92c7b856b46c650ac9f7501",
-      "size": 35148
+      "name": "rsyslog-snmp-dbgsym_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "0c7d8611844d5e03afa892878cab09122af7c7f8422e2b87d05e3d72c8ca74f0",
+      "size": 35156
     },
     {
-      "name": "rsyslog-snmp_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "a49af04e2d3b6b9f6b3dc85c3ce0a49355ad39751811e575dd1fbef79b64e655",
-      "size": 331120
+      "name": "rsyslog-snmp_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "185ad32904db9721c24774a6c241810b1b1c42c110ee900c45fd9b8263a3ddae",
+      "size": 331108
     },
     {
-      "name": "rsyslog_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1.debian.tar.xz",
-      "sha256": "defc05095c0e74d5b143b4b31835597837998565f81aef049d5086b017c79b49",
-      "size": 35152
+      "name": "rsyslog_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1.debian.tar.xz",
+      "sha256": "5029a92768180cdbba9c4f5d2c9c967e82894123a1f269e0ba379f133356f6a3",
+      "size": 35136
     },
     {
-      "name": "rsyslog_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1.dsc",
-      "sha256": "73003ad0add495f87841dc1e7e44d7f47dd2a803ac77c002001303acfd3a79b3",
+      "name": "rsyslog_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1.dsc",
+      "sha256": "9526b36497bf7e57588d2b76d6687334f64920a8b5a692e488006df3455faf58",
       "size": 3135
     },
     {
-      "name": "rsyslog_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.buildinfo",
-      "sha256": "8dee899e97598e365040e855d1b4188cef06103a6c3c010c00cb2e6bd02496c7",
+      "name": "rsyslog_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.buildinfo",
+      "sha256": "f799dd92124518a16c7164f628715faa3a7d511c2d40bd192fe83eff97d81ba2",
       "size": 26307
     },
     {
-      "name": "rsyslog_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.changes",
-      "sha256": "5d12c5d11e910372bbe0d9d0045830fc311ca965640cfcf05709bf211659d405",
+      "name": "rsyslog_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.changes",
+      "sha256": "e1fb968f301e275dab50f5e598c9995b671bdf22ac36aa5fdca828cc308aa8de",
       "size": 18194
     },
     {
-      "name": "rsyslog_8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1_amd64.deb",
-      "sha256": "3235e6cf6fbc0ce1f86f20d28f1887cc837fd3335e3439a1bf1913346a715fd9",
-      "size": 877312
+      "name": "rsyslog_8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1_amd64.deb",
+      "sha256": "13a0b67e9c631ab188ff4297f0b694640aedfc232b9af1101c5469f288b3b14f",
+      "size": 877388
     },
     {
-      "name": "rsyslog_8.2608.0~daily20260627.6+gitdae79410073c.orig.tar.gz",
-      "sha256": "70817ea615c4e648a90bb192ff261724f513da728bd5f04e5bee5393bcfaf4ee",
-      "size": 11345899
+      "name": "rsyslog_8.2608.0~daily20260627.7+gite30e1decc31e.orig.tar.gz",
+      "sha256": "0b584af283c906709d43f49a6db37f85756030cc07048ea7642ffdab59ddccdb",
+      "size": 11348346
     }
   ],
-  "git_sha": "dae79410073c1fcdcef66d3c0917b234e1dde5be",
-  "github_run_id": "28290906940",
-  "github_run_number": "6",
+  "git_sha": "e30e1decc31e5062d3eb7cf751293fc17e40d529",
+  "github_run_id": "28291205250",
+  "github_run_number": "7",
   "package": "rsyslog",
   "suite": "trixie",
-  "version": "8.2608.0~daily20260627.6+gitdae79410073c-1adiscon1"
+  "version": "8.2608.0~daily20260627.7+gite30e1decc31e-1adiscon1"
 }

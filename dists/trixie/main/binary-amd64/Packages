@@ -1,0 +1,718 @@
+Package: rsyslog-clickhouse-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 66
+Depends: rsyslog-clickhouse (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-clickhouse-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 52088
+MD5sum: e2e12dcd5c8e8e5bd079f89c8e6b083f
+SHA1: 970ab98283469ca34b337ab51290a1b94c51eee5
+SHA256: a6acb8d359fd8bdf89ad33326eee6eb701c5bfc8d40cd0e1883e174a1f6f3ad0
+SHA512: 021eccb6c05876162575b341229d3667a50d0b2698ae0338db4556df3a97167125caa6a9a893997982931844c80a82f290bbc67b543f24c94355309c1963adcb
+Description: debug symbols for rsyslog-clickhouse
+Build-Ids: de9e7c163c8ffd5c26f659f390b4b8c832bbdddc
+
+Package: rsyslog-clickhouse
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 358
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-clickhouse_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 332328
+MD5sum: 1b1e5878100b391d5e37e67ac6f174bd
+SHA1: 23977bf9cd440b36439ea4f36088212cedabbb07
+SHA256: 36a6433ea8fd6e091b371db90c44ce1065b5cb301fe2d83cc142b0af265352a9
+SHA512: a59dbd182c3d298b2091a15605e909b359bce679b843d9fe2cd5e238c121844307988fe76a328e9dd0f07f7031cde06135c8d8a7986808e83d8335066c19c836
+Homepage: https://www.rsyslog.com/
+Description: ClickHouse output plugin for rsyslog
+ This plugin provides native support for logging to ClickHouse.
+ ClickHouse is a column-oriented DBMS (columnar database management system) for
+ online analytical processing (OLAP) that allows users to generate analytical
+ reports using SQL queries in real-time.
+
+Package: rsyslog-czmq-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 89
+Depends: rsyslog-czmq (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-czmq-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 65792
+MD5sum: 2f6d0d30b4be7c0bf4846d1704212076
+SHA1: 60c282f06201b33ac2e0d8a05fcfc27306886e42
+SHA256: 5c69f25d465813d93effe0cdd4df66a57ad0221c10899abab6cd07f692b9d22d
+SHA512: ad547a51efdab0e28fe89daeef7b20d479974790e0356bbe0247495ced252db566a0fcc8f2117234b07ec0b983c8bc692ff8a302615d31f32f1de7bcb26b1b3f
+Description: debug symbols for rsyslog-czmq
+Build-Ids: 1d39509172d4671ed64f43211582966e9db11677 d1aecd3399dc5fd1de99609dbbeff608c09ef1a9
+
+Package: rsyslog-czmq
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 377
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-czmq_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 335548
+MD5sum: d91481ae258dd659e5d893eabd5df568
+SHA1: 5c1269a6b3af45bb6d6a96f7fe7e68f16ddc5ebd
+SHA256: 0f3c07d85b94f71f2982ba45f7b6666d35dc1fa8e34bd41c5c5e8adc34a304a3
+SHA512: da919e03f6688c6913a23e361bd55fa8e2757fb12ec1c6ec2d4045736a363618b6ff01d5ba40b98c3fc12e83348eeddb6abf1c39adae232f5540cc69ae9e77cb
+Homepage: https://www.rsyslog.com/
+Description: ZeroMQ protocol support for rsyslog via CZMQ
+ These plugins allow rsyslog to send and receive ZeroMQ syslog
+ messages via the CZMQ library.
+
+Package: rsyslog-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 2789
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 2184048
+MD5sum: 4dec5b19fa3711e9fb8003e508c8f643
+SHA1: 5cc0b1b935bae807efbe240d1b8d91a855d85019
+SHA256: 991f0cd7a12a29e5040d4e4988d5250e62b5ecf1be3e454e2ac890fe295f6201
+SHA512: 071163ff762f313f2c86d6e64bd589c83efbfa9a61157245efd68fcdd6471be4fb3e5593f36492589ba533e479267e3d5b66a9946748df04415aab1005f38daf
+Description: debug symbols for rsyslog
+Build-Ids: 04b098d1d790bb3baecc27a72d55513a6853b6af 0720b56ab77e1389b43d74c9c3d1d6baa2534999 082142150f67d25e6206de212d89539b48cce582 17324b1026f466eea3990f86144fa2c9125d9be5 1b2393003a3890cf785b86e9376d8f3d29cd7c42 2015a85d530f245f3e2e24dd439ea0b3d695202e 20edeb4884b5a28bfc14a699345ea48d9ea307e3 267c5252918e25187dbb6630c49558f458949d43 2fb0e7aeb7f3297d19f5930e32622d547fa757a6 33252d3f04c42b70f8ca88c32b4983fc1602fcba 4752e9236304502c335ad83b40dce3f9d35f68e8 4832cac7e138ba27deee8d03b36e67d9f8677d1f 4a33ee2eba2c278c3f5d70b720da1dc9b20f6325 4e748118d15a39eef7245e1cbfbfae005aa3d054 533d8664e701d41e1d3b50ee43cdb62ac71800d4 53a36d8d9472264e928f8676183af40cfbf9b65a 5b2dbff83154811d4087d98141bd7c470bc0e321 66a94e566f53e3d31c2d09b5fafe7ecaa7b25d9c 68641f4fef188cb8f03bfa736f68b8e52588dee5 7d792ff9f35a1659b76649d0f2ed9fe239c23566 845a78ae0aed44807b087e1bc4116272210509f9 8ae22f8b83ea78c4443dbdcfc7858b5fed812d11 90de63439e74735eb46c36849f6d60db55b5571d 9b48f8f75d595649475801d30a0b67915625afb4 9d8558d0dca4f8425779d9d6c34ff6788f5c6213 a13b97f16da3327b5b097e869c6c0e06109886cb a9d96b71f60567e052c8f2d56f82b2fbe475d378 b647fa100645daf122513a42924da4653f2a2455 b99de93ed29b8104e0f71b48f385d005a44660bf bc6ee048aec698c923715697b841ead0e22e23ed c939c6d20553a8c09d33568baee2ee98dc7c0319 ca59004b8d859f8f3975bf08cb3df91db552a25c ccfca50507f2f29c3fa39a58aa63b70a4513e1a0 d98a4d552a8c9f08d20e11eb9868a07a5df4fb0e df8be169b410200a40d48d9299e4aca54b04bc93 dff9ab41d233e8074aa2903789606a2c7968be68 e605a8a6997ac244a982361d1a5736e8a885be83 f1c5cddc12fe3afffcd432092052acbba0c4c734 f53279d86393b7135d0a2979be2b18ef136a131e f853bbf272724402d6cefc5e01ded1f7cee2534b
+
+Package: rsyslog-doc
+Architecture: all
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Built-Using: sphinx (= 8.1.3-5)
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 38408
+Suggests: doc-base, www-browser
+Filename: pool/main/r/rsyslog/rsyslog-doc_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_all.deb
+Size: 7809796
+MD5sum: 8ee87ad9d449abe984b3856141e1b1c3
+SHA1: a98bd308bcc1db4148c4edf085571fb068e64d33
+SHA256: 69eed9b7cbe13157d8868b8cdab24899f45844c99d4a474c514848ab1b0faf96
+SHA512: 9a6dbe57c9ed4a45dcfcb00688392d29ba475429aa78ac102eaabef326356659a8d7a107572ade74e18014e04c6c0e2836d0d0c4af5729433d903b0f6ce8ec91
+Homepage: https://www.rsyslog.com/
+Description: documentation for rsyslog
+ This package contains detailed HTML documentation for rsyslog.
+ .
+ It describes the general configuration file syntax for filters, actions,
+ templates, etc, and has detailed information for all available configuration
+ directives.
+
+Package: rsyslog-docker-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 80
+Depends: rsyslog-docker (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-docker-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 63964
+MD5sum: cf3194734142b275a03c6f74970f5ea0
+SHA1: 410bade9dd9a8990d8c84f3ecf3dfd26a15a5836
+SHA256: dfc8854eac7ba9837d7a090354a67a4bc12b7dd5809cbb4229b54c31240b6264
+SHA512: f1795fde49b6b58a9862c63e2a2ca9c745a7e21f2242ab435ddcaaa4569257cecf9df776403730e8b552073a39953d777f5c5f5ca1fb53cf66c3d19cc870f0fb
+Description: debug symbols for rsyslog-docker
+Build-Ids: 424152a8e9eed6c0af66c0b59b35f376c146f266
+
+Package: rsyslog-docker
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 371
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Suggests: docker.io
+Filename: pool/main/r/rsyslog/rsyslog-docker_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 336988
+MD5sum: 318c33147fc5eb1579c55f765a2ce177
+SHA1: faeba44347b526f7818e3f92a56a767fb5f2b897
+SHA256: 7e8c1178b180eafc9a603c37057b4dc183bdd8384056e7dc40748c626dd5e0eb
+SHA512: abb4df670c06492fade93aee997bbe4d35a7d6257b1e765fe3673d3d64cbbf5083c3372f960a0ed1d55dbb2d7ef9aa9539a173d0766ebcf44e510a0ab0eb86a1
+Homepage: https://www.rsyslog.com/
+Description: Docker input plugin for rsyslog
+ This plugin allows rsyslog to receive container logs from Docker (engine) via
+ the Docker Rest API.
+
+Package: rsyslog-elasticsearch-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 93
+Depends: rsyslog-elasticsearch (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-elasticsearch-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 78008
+MD5sum: af4adec9db90edc29e06766005037907
+SHA1: 9d482e83f9c791f310fb1a38550463623fb6f762
+SHA256: 3d3cfa365ac8a857eb9460f66019430b4fc57464a8ccc4e0c973ad96d27bd65c
+SHA512: 433c5af33d40edee7b90743099408e7ddfce0a69c1ef5b98396eb77c1d55c301d066125ff415def7d1e817a59ca913927298e69e805a17fe9dd1b3de97f752b6
+Description: debug symbols for rsyslog-elasticsearch
+Build-Ids: f00873137df4ecd51e178ec166fe9333fbf9f156
+
+Package: rsyslog-elasticsearch
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 387
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-elasticsearch_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 342648
+MD5sum: 3a8e3aa6611f5c878cbe113115c4c24a
+SHA1: 12f70e86e7eadaea81d4ec61ab891977e180c283
+SHA256: a54e9467a5cf024b17b53e139698a6ac1661e4e56b96e85db8c5fbfc2cd9dbf7
+SHA512: a7acc313d933663b77f9ad06052eb7b50885aa77e0af34714d47b3fe04565052add677bfda20da5f31134d86365282cf7cddeabe2264bd3ef57ef89d1fec1ced
+Homepage: https://www.rsyslog.com/
+Description: Elasticsearch output plugin for rsyslog
+ This plugin allows rsyslog to write syslog messages to Elasticsearch, a
+ distributed, multitenant-capable full-text search engine with a RESTful web
+ interface and schema-free JSON documents.
+
+Package: rsyslog-gnutls-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 85
+Depends: rsyslog-gnutls (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-gnutls-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 68732
+MD5sum: 6046d3f75d10b53e9e03921ae0af897f
+SHA1: 3dc891b4c8ec356f71de11e339861d44771edb1b
+SHA256: 4b7b664ec544bed0e61b516ed4c4d569e268a3fa1d0e66ebd9347c61f3e13690
+SHA512: d45921ee633e132fea986d82f294794ee30b4d43c51259bdfb45edfab93c9ad622f9cd23c296acc50f62b3ccc1dd689fd6edb8088992b53c40076ea4692370aa
+Description: debug symbols for rsyslog-gnutls
+Build-Ids: c7f8f05ac8ba3bd13f73d4e1ce9a63c049b98cdd
+
+Package: rsyslog-gnutls
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 379
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Suggests: gnutls-bin
+Filename: pool/main/r/rsyslog/rsyslog-gnutls_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 340096
+MD5sum: c89062b49eb11599f2fc679fd0ca6486
+SHA1: aee9c0becb02d8baa63de0367f21633c54fd49a2
+SHA256: c7aea2782b3964cd563656944acab8be67c265c2d6aaf452a28b9efa889fc66d
+SHA512: 102be2c4be9d11d429817408c778f1b1a88996ef7147cf76d2ecc1bf9107f27b9fe31876a1592d03679418b84e1f3f0defba104099420c232dab192a9dc22b86
+Homepage: https://www.rsyslog.com/
+Description: TLS protocol support for rsyslog (GnuTLS)
+ This netstream plugin allows rsyslog to send and receive encrypted syslog
+ messages via the syslog-transport-tls IETF standard protocol using GnuTLS.
+
+Package: rsyslog-gssapi-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 126
+Depends: rsyslog-gssapi (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-gssapi-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 97664
+MD5sum: c0cf6309f16740714750c968ad6e9dbf
+SHA1: 660b7a19c402beaa1887a8f6ee9310789046226d
+SHA256: 7238f8276f05888bdb615d7e2ed4aea5c0ba4d0846c931ae27a7173876e5b55b
+SHA512: b58db3552c2908bf4d23d546c2d003fb7f24250d11bbb6d96f06b001ed6d62b3dea5e3889e34611c705244160204ea1c2f997d6439445082cbf67b34d10054f3
+Description: debug symbols for rsyslog-gssapi
+Build-Ids: 028c04f2a67850608895dc778b31844770ebc0aa 15eccaf4e33b24b221ba02e7a80db9746b0f3078 deff47dfbc3befcb70163f00cfe9341aec5d5726
+
+Package: rsyslog-gssapi
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 381
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Suggests: krb5-user
+Filename: pool/main/r/rsyslog/rsyslog-gssapi_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 337456
+MD5sum: 58e1f2d425ed2973504e0f698aae98c6
+SHA1: 44f2b38a104690b682da53e460d122261763a727
+SHA256: fd793bf70335ce3259bc8bb67ab59182a4498946eb9bcc817acdab4b92d660c3
+SHA512: 3a3dd3b8b3ee8a8ad4ab98f40ddd57a982d27040aa8e1f0c60bd25230062cd3b5c399a5b83c95aaf17f65d456c2fc59f13a91b32fa1339692ac0d25c9c90f360
+Homepage: https://www.rsyslog.com/
+Description: GSSAPI authentication and encryption support for rsyslog
+ These plugins allow rsyslog to write and/or receive GSSAPI authenticated and
+ encrypted syslog messages. GSSAPI is commonly used for Kerberos
+ authentication.
+
+Package: rsyslog-hiredis-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 113
+Depends: rsyslog-hiredis (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-hiredis-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 89836
+MD5sum: de4ac36703274664365c62de33cd4885
+SHA1: 08a265e66be4d8c47bc0026884c0147a2b4fa9cf
+SHA256: bddf6f28d10c67ede2a9b2e6e8e7c00803cbb4a849858c96a7d20be0c35994c6
+SHA512: a01578dffa4b589f3b6c3da21d133fca203ef7e64604d02ab3c91b456dbf9166384b598c4c29541965770965ed11c4d1928bdaa597ad33bde15ef5cc882d1bed
+Description: debug symbols for rsyslog-hiredis
+Build-Ids: 9a5c663a9c6c2d5230ef6093437dd0f5c62fb9a6 b857c7983dc7c0972deff856ee2cf9d8df38a3af
+
+Package: rsyslog-hiredis
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 406
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-hiredis_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 345904
+MD5sum: bf2bfece0f7a8fbb2a0211f7ee33fb40
+SHA1: e30f6e4ca3166ab1d0763f8bec260e278fcf8024
+SHA256: 00f2167dba54591e9f35bd29eb402ab63da1f720a98ba245beae08b78857f6e7
+SHA512: 5a93f1377e8053c3e139ee9268865c452d1e6e3889cad259e16076fa67861dd80d39ae1509dd87a3a359eabdd338a0d822c16e5f11e30b16d8a394f104f90c6e
+Homepage: https://www.rsyslog.com/
+Description: Redis support for rsyslog
+ These plugins allow rsyslog to write syslog messages to Redis and read entries
+ from it. Redis is a key-value database with optional persistency.
+
+Package: rsyslog-http-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 93
+Depends: rsyslog-http (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-http-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 79476
+MD5sum: 0077ca012bdee2806ba362e0c8439395
+SHA1: 1811bf78517f9c753b674eb0191862d1c9cfaedb
+SHA256: ac796bd78b5c04b5c25405c4255d71e00957f4e7307a1ddbbd831f5460c2da73
+SHA512: 756a48aa2bbd3d55ca135d001fc939bc546efdb0612bbcbbbaf6e0cd9909b8a5d7c798f56ce777d0517e0b9360500f84e5963a7db9c5ddbc61b3cea273fdedb4
+Description: debug symbols for rsyslog-http
+Build-Ids: 9087c678f6106879a59676d184a4a749449420f0
+
+Package: rsyslog-http
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 387
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-http_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 343728
+MD5sum: e9fc18d4f3d7b2a9816668fd29e168ce
+SHA1: f9c506b72138749bfe0b44c350ac1a48ebecf059
+SHA256: 29490e7ebef7ef8cb49d6696f996bdcc4c240f0e49c8913a5459f07fa9159b22
+SHA512: 79f4947662b20a81324d114cb7190d6931e4cf06c2c2a3744ab4a560dcee4e612692bdc6c417463d9aaafe709ef87fc883eb8e8b3843950080e8810c38d51179
+Homepage: https://www.rsyslog.com/
+Description: Generic HTTP output plugin for rsyslog
+ This plugin allows rsyslog to send syslog messages encoded in JSON over
+ HTTP REST APIs, including Grafana Loki.
+
+Package: rsyslog-kafka-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 131
+Depends: rsyslog-kafka (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-kafka-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 102240
+MD5sum: d8ca171d9c7df2ad84412f2311aeef31
+SHA1: 30df6b634ee50e8a71391f355ee79148d2d073aa
+SHA256: 6093ebf5a6e40c13e2d9573363cbd07d59aaf5654978f4401fb3fe53d2e71b6b
+SHA512: 9bfaebf4979cc69f75ad9076bc90a94b5410004a4e23308105b846fb3a5f8477c71139eb9ece14bee5c1e48a40fa1aa49026e8dfdf15edca04d8d4ad78ae920f
+Description: debug symbols for rsyslog-kafka
+Build-Ids: 0b930b81831520f8adf19c5cc7dac1f1c3daced5 3bb60365f0c8fbf22947c1f51a8f11fd3beee687
+
+Package: rsyslog-kafka
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 421
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-kafka_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 351012
+MD5sum: aec1f7e94cdb8e20590c532459a805df
+SHA1: d98cad53bc4e29a16e17be2cd6d6cce79cb7acfa
+SHA256: edb42c8b7cb331288131d3b8fc7fa2fbfdfbd0ac8d99131739268eea66ac6794
+SHA512: 4938b2df217dd1f0b04346c31147479a8d556550f9de5da1db831c69e32069ab6aae71aceae82649038f4ca13433cc4f1ad6fdddf2532a2d3184dd44fbd6bf15
+Homepage: https://www.rsyslog.com/
+Description: Apache Kafka support for rsyslog
+ These plugins allow rsyslog to send and receive syslog messages via Apache
+ Kafka, a distributed and scalable message broker offering strong durability
+ and fault-tolerance guarantees.
+
+Package: rsyslog-kubernetes-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 77
+Depends: rsyslog-kubernetes (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-kubernetes-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 61792
+MD5sum: d88a6f72d6d43622ba8a03a83d679994
+SHA1: 845f462e17f00749bf161d062bb2580d3905729f
+SHA256: e8d66ef417a752635d145fbd0d44229e738345bf4398609dd0e0edb38dfdc07d
+SHA512: dfeafcb8e3a34747a88cd2525d8bf3f9d1c7898ef801769154aa6eb7502614797e1ecf6c4a4371cf6caffbbabd8fcd5120799985216a988b693e3c2ed9660aa9
+Description: debug symbols for rsyslog-kubernetes
+Build-Ids: 46118417aec54bbe73d807999908b8c0638b1229
+
+Package: rsyslog-kubernetes
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 379
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-kubernetes_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 338916
+MD5sum: 14f72397671e769122987271ebe09cb1
+SHA1: 353b669f343a59912d6364ed69087c94ebbf5c60
+SHA256: d7ddfee4eb498be926bf7ba086c48c89ca5405297cf1d3f84dcedf58fefc7173
+SHA512: 53107409c392acc9de1691dfb54ae78a3bebb7948362c3c312adf979a583a0e992989743069c06aa85405c27266d9d8d807d73f194545e20b8046eed2471e5e4
+Homepage: https://www.rsyslog.com/
+Description: Kubernetes metadata support for rsyslog
+ These plugins allow rsyslog to augment syslog messages with Kubernetes
+ metadata.
+
+Package: rsyslog-mongodb-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 57
+Depends: rsyslog-mongodb (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-mongodb-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 43112
+MD5sum: 94bc45a0575fb3ef641dfbd67047bd24
+SHA1: baed8b016d562d3558bf01d4603815c96b9c7a77
+SHA256: 957efdf3e3278fa1c812e41141310faede178ba8ed386ce54360f2a3072a9851
+SHA512: f3c31cbdc1820058ba3187a4bb667af9aa29cb3b52483de2f159e09898aa87cb1a0c749af995b094085bf336edbaae43ec6a83d7e353ddcb6d3d569b30324bbd
+Description: debug symbols for rsyslog-mongodb
+Build-Ids: b2664ae7bca1bdab7da105b7995d4e44ff797177
+
+Package: rsyslog-mongodb
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 360
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-mongodb_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 333060
+MD5sum: 942c5d784ed9d7cf5645e1c3d2c7874b
+SHA1: f8ff8efe34f1b5ba235d181b08ad42f5b294ed73
+SHA256: 4a187e20f0d28f1221c9f2796e56ff72f5eac797666d090c9d9e58a7e0d58cc4
+SHA512: 4a8ff59a881686a9f820fb3fd8b2837e9cbdfb4cd6882203adc3167193c13ebb4080c0c8dc8e8aa54c7fc5a507be398f96e6cee5b84d7cbe2e2be8224f817079
+Homepage: https://www.rsyslog.com/
+Description: MongoDB output plugin for rsyslog
+ This plugin allows rsyslog to write syslog messages to MongoDB, a
+ scalable, high-performance, open source NoSQL database.
+
+Package: rsyslog-mysql-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 56
+Depends: rsyslog-mysql (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-mysql-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 42652
+MD5sum: 35ae6534ba04c9346e15092791d32b6d
+SHA1: 4d8194fa630c2ccb68c197be87516c678c4a0891
+SHA256: 682c25615d9a872bd63b0cea75392acd238d0f4170354f8e439dd7922715af51
+SHA512: 7b6b5f04aa42207e1cc6c39f9a6676b916395dcd80747fa066a8e338ba0c37673317f04ac2e153815903cd2d7d889b6dca846c13c855aa091c4387ac588b4a53
+Description: debug symbols for rsyslog-mysql
+Build-Ids: cf48c85d73fa2eed2f037692fa7453ad58251b2e
+
+Package: rsyslog-mysql
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 363
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1), dbconfig-mysql | dbconfig-no-thanks, ucf
+Recommends: default-mysql-client | virtual-mysql-client
+Suggests: default-mysql-server | virtual-mysql-server
+Filename: pool/main/r/rsyslog/rsyslog-mysql_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 331996
+MD5sum: d68c7679f55bf322375c0d3d4f82c80c
+SHA1: 1cf61981d978fdc94dac8457001add56eaf23641
+SHA256: 7b94314d6c92c7b3c96965650c75151dc7a86f21fdb710bca17b3fdd5e73fa4e
+SHA512: 76bf1bf06dd0f11c4d1b95ffbce27bc8739ae4ea0647c4ca30f4e31c8bf319eb2a6d91bff64ffe3d677d33d732f3a47ef99cbe69407b0e209114d632afb3bc74
+Homepage: https://www.rsyslog.com/
+Description: MySQL output plugin for rsyslog
+ This plugin allows rsyslog to write syslog messages into a MySQL database.
+
+Package: rsyslog-openssl-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 200
+Depends: rsyslog-openssl (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-openssl-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 159804
+MD5sum: 9aa6fc796ad20d0504f908f70c8f7fc0
+SHA1: 1c076a0d3d2207bc11af2ee934460d207e511f3b
+SHA256: 4724cdb5ca4864d53cbd3d87dba99032d133cfef4b195ac4faeadbaa28fb940b
+SHA512: de94bd35e119858ae0cc5c6faad89dcb8c255e9f9c66c5077a683b5048de63ce4b54ecc08570cd25f05089ab6acc27817aadc4103749c347b948a21c4b8f4551
+Description: debug symbols for rsyslog-openssl
+Build-Ids: 60a056df76babf0278ee7876bb093247cdc0fd4a 9e28c621742f4b9861a592b1f90ee61a3e0d2d8b abd1080970a893a6d713b161f9df13e30405f20c
+
+Package: rsyslog-openssl
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 484
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-openssl_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 365372
+MD5sum: 0b47d3c7e145c0e3f288438e1a125e52
+SHA1: cdee8ff6e2e82bb9c78520e06ab36943c525c16c
+SHA256: d537fff11eb7ddcd89eb031be2847be55610924f0a5155064f635a6b4aba91e6
+SHA512: 0b438bd359416c2e729b628755abb57a31284c65201bbf6d5f8478b09148e0318afe35526cace5b56d99ec7538d21b1e5e930ea66843131d73997ce79f3c3329
+Homepage: https://www.rsyslog.com/
+Description: TLS/DTLS protocol support for rsyslog (OpenSSL)
+ The netstream plugin allows rsyslog to send and receive encrypted syslog
+ messages via the syslog-transport-tls IETF standard protocol using TLS.
+ .
+ The DTLS plugins allow rsyslog to send and receive syslog messages via UDP
+ using the DTLS protocol. This enables secure message exchange as specified in
+ RFC 6012.
+
+Package: rsyslog-pgsql-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 45
+Depends: rsyslog-pgsql (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-pgsql-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 32348
+MD5sum: 7f897269950b3b495dc409a54eb04519
+SHA1: d36cc94d21a296e47160bcf4fec972db2cec8423
+SHA256: 1998b792c0bd50a49d7a219be2e9d9d989e27a0e6cd8c89fb6874cb59ba30ff0
+SHA512: 54e7749012ceb52151354c74a37c1857e2a154bc6190ab0328f9b4607d079dafbc48ea250e9e33f3a9539f9ba271b161b638331ab48b6cfffc8a0d540e1ad3ea
+Description: debug symbols for rsyslog-pgsql
+Build-Ids: 88f5f09a2e27da096aead5ecb6ea630a2c24cc36
+
+Package: rsyslog-pgsql
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 362
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1), dbconfig-pgsql | dbconfig-no-thanks, ucf
+Recommends: postgresql-client
+Suggests: postgresql
+Filename: pool/main/r/rsyslog/rsyslog-pgsql_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 331400
+MD5sum: a4cb0472329a1610b402e42c3728604e
+SHA1: 2bca703a7930a35b7f7d8350537b60228ca4636a
+SHA256: e41f2239bba0852aeb5d5620e5cbc8840aea582cf534a84e6a2c8a4897f4a44c
+SHA512: 0719a2edb1d17821e21f10b07ce9826625f87ea4b67406bd311e6f17ca233ba4862f76d187100fcc16caa8abef21b453f160e5deed80a4d85445250181e5c045
+Homepage: https://www.rsyslog.com/
+Description: PostgreSQL output plugin for rsyslog
+ This plugin allows rsyslog to write syslog messages into a PostgreSQL
+ database.
+
+Package: rsyslog-relp-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 104
+Depends: rsyslog-relp (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-relp-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 78280
+MD5sum: 4fe83c4c25e4709bebc57458d75e3a55
+SHA1: 3edf933514180620d8b627cb3efac4aea5401eb3
+SHA256: 93bb2df8df76dc4b8fe8114df28e7e0b3bb3ed58430d0626426e05ced9c89f0e
+SHA512: 22ed5bceae65039581b99d631b256a1d70d29a3aa7d2b5abb16049ac6c5c365124599b911320a78c51fbdc2d251e5ef32468319e9e738d558d7c957d5c64558f
+Description: debug symbols for rsyslog-relp
+Build-Ids: 22a12e7d3c03ccb116249261fa813010511c3fab adb2cc46b2fe18c74f2337bfac53e40aff179d2c
+
+Package: rsyslog-relp
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 391
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-relp_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 339164
+MD5sum: c328827f5358335007711b8467df78b4
+SHA1: 8290fa517c23cb122f24e22d0a7e2419e158266f
+SHA256: 297cb3fe8e047b8399f7097a9d2610574c4facd0ae1f4fc23636bddec9b74c25
+SHA512: 1b6f0c5c276959527d2b4cd145b57fef98d763bfc1dbddb47d4dba6c3a5170b2d4058dc72c765675630e3cdcba329298933fe3063339e457b1cb7c49e4c12d44
+Homepage: https://www.rsyslog.com/
+Description: RELP protocol support for rsyslog
+ These plugins allow rsyslog to send and receive syslog messages via the
+ RELP protocol. RELP ensures reliable transport over the network even on
+ connection loss or if a peer becomes unavailable.
+
+Package: rsyslog-snmp-dbgsym
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 48
+Depends: rsyslog-snmp (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-snmp-dbgsym_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 35152
+MD5sum: b85e73cdd85c2ef75d8439642ae29fcf
+SHA1: 30fb95dd424d80b00ab4bc827a997abd3e6957f1
+SHA256: 2c1355a75e1dba0b1e09c836c55025fec1f791da9097cdf150bf592abe81add7
+SHA512: c0eef8c29995bb42efd428ad2fe8ee1e1e2458ee41c86f3e323de9d44828678dedf815491054b04266e214f10931bf5b214d58a97550614640de722ecf15a83f
+Description: debug symbols for rsyslog-snmp
+Build-Ids: 913a33cb9028831821cb32daf1471b658eff0618
+
+Package: rsyslog-snmp
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Source: rsyslog
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 354
+Depends: rsyslog (= 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1)
+Filename: pool/main/r/rsyslog/rsyslog-snmp_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 331100
+MD5sum: 96ff32ac06fa29ba9636a58977387500
+SHA1: d90fc87efd5ca7ca38768957ba477b36a88362b5
+SHA256: e92b5f0b9043b63232b023b22c955dd8f8813fe3e986f48f806dfe8638bba009
+SHA512: 2ce759f9f998ae9c46243ccf4df5e57ae6b7d90a5791b6b43418f3295fe52841f21c5642da193284304dd38d00ade200f898b6f13cc84c91cb5aff8a4335063d
+Homepage: https://www.rsyslog.com/
+Description: SNMP protocol support for rsyslog
+ This plugin allows rsyslog to send syslog messages via SNMPv1 and SNMPv2c
+ traps. By default, SNMPv2c is preferred.
+
+Package: rsyslog
+Architecture: amd64
+Version: 8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1
+Priority: optional
+Section: admin
+Maintainer: Michael Biebl <biebl@debian.org>
+Installed-Size: 2288
+Provides: linux-kernel-log-daemon, system-log-daemon
+Recommends: logrotate
+Suggests: rsyslog-doc, rsyslog-mysql, rsyslog-pgsql, rsyslog-mongodb, rsyslog-elasticsearch, rsyslog-kafka, rsyslog-hiredis, rsyslog-snmp, rsyslog-kubernetes, rsyslog-docker, rsyslog-clickhouse, rsyslog-openssl | rsyslog-gnutls, rsyslog-gssapi, rsyslog-relp
+Conflicts: linux-kernel-log-daemon, system-log-daemon
+Filename: pool/main/r/rsyslog/rsyslog_8.2608.0~daily20260627.5+gita3e42a5a5cfa-1adiscon1_amd64.deb
+Size: 877528
+MD5sum: 73b484c2919febadb78a39b4bab008e8
+SHA1: 5f7469954ad61c6e72c997d01f5baf7963f32d95
+SHA256: f4d2c8f9ee7fa1f2cbb76a2cc78c1de6245ad2242715342e77dd679ff6405a47
+SHA512: ded9a7a666f85ce68316678c970d97f380465870e94491acb3d60fe5df75b2b9e450b490509b09f38921f45c5cd0a3f1e0d4638494d73da301a71a7e9aefd21f
+Homepage: https://www.rsyslog.com/
+Description: reliable system and kernel logging daemon
+ Rsyslog is a multi-threaded implementation of syslogd (a system utility
+ providing support for message logging), with features that include:
+  * reliable syslog over TCP, SSL/TLS and RELP
+  * on-demand disk buffering
+  * email alerting
+  * writing to MySQL or PostgreSQL databases (via separate output plugins)
+  * permitted sender lists
+  * filtering on any part of the syslog message
+  * on-the-wire message compression
+  * fine-grained output format control
+  * failover to backup destinations
+  * enterprise-class encrypted syslog relaying
+ .
+ It is the default syslogd on Debian systems.
+

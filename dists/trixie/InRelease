@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Sat, 27 Jun 2026 13:38:37 +0000
+Description: rsyslog Debian daily staging packages
+Label: rsyslog Debian daily staging
+Origin: Adiscon
+Suite: trixie
+MD5Sum:
+ c2fc1dd4ea98b7bb9aa63e3c6ab22984              210 Release
+ aabe880a3c33bd9f13920168e1f3a993            34702 main/binary-amd64/Packages
+ 917240136b30d3db6f9ecff7d485c139             9704 main/binary-amd64/Packages.xz
+SHA1:
+ 55140bd5b35192e47deabb3de072e520aa957cfd              210 Release
+ 6e706ddc694d68a8813bf86a4af1d511a0477de3            34702 main/binary-amd64/Packages
+ 74cd451c821c135d57b1ae59feaef6dc44a84c53             9704 main/binary-amd64/Packages.xz
+SHA256:
+ 117d6d2669fc827b3dbf7cab5393448e6f4aa228d292079788f867bf38a26045              210 Release
+ 4ad1f3b86b7774d3a088625e9fa1bdfa40692c969d1aed87950ce7f9c5a919c2            34702 main/binary-amd64/Packages
+ c9870c9806035beab15c94f0afc0ceda20b9b7c270eb767286d0d56b1af67c7f             9704 main/binary-amd64/Packages.xz
+SHA512:
+ 1064e6c5f6845f2e2993499fd5d3f7eadda50b9aa645660eb7422cc4473531854fb965704ec8b8e1b50448b36affebcce2b0a6f79914d5a5461e4bd6148c1048              210 Release
+ 4f4424fbe1bb33c02e6e3bf163764e8111c58062f2a386e0cc2ab0d21e9f686d6708c389d25886f325965e78cda4857260c5261aeb1b5909cb055adf05095f06            34702 main/binary-amd64/Packages
+ 93b5cc9aad52a7c4a19b9e262b4cc5c11cdcf64ee09c010305253c33df53f21109c4d3210fc64636b8a650d253dd6039661e2aae3f1e7432dd8b2137052d3f2f             9704 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSzx9XO4lwRhskxUrPicNCfMXwVegUCaj/SXQAKCRDicNCfMXwV
+eigFAP9Mu3yAdzk5B1fMzTKBv6ICdz0H87gocz9BUiOt6mXRpQD5Ac4duLmcJ6if
+voaRcLzz/FLxlxPqD8KJS/cH5PgQzAk=
+=cgai
+-----END PGP SIGNATURE-----
